@@ -37,7 +37,7 @@ echo "\u{FEFF}" . $csv;
 ```
 
 * The keys of the first row become the column names. A later row may leave a column out, but it cannot add one.
-* `getVar()` with 'n' returns the value as it is stored. Without it, the file would contain HTML such as `&amp;`.
+* `getVar()` with 'n' returns the value as it is stored. Without it, the file would contain HTML such as `&lt;`.
 * The logger is switched off, because its debug output would end up in the file.
 * `"\u{FEFF}"` is the _byte order mark_. Without it, Excel may show "Zoë" as "ZoÃ«".
 
