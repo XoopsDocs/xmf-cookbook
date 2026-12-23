@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XMF Cookbook
+  structure:
+    # One book: SUMMARY.md in the root lists the pages of all folders.
+    - type: space
+      key: space-xmf-cookbook
+      title: XMF Cookbook
+      path: xmf-cookbook
+      default: true
+      content:
+        directory: ./
