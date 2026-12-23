@@ -71,6 +71,5 @@
   * [Uuid](reference/uuid.md)
   * [Yaml](reference/yaml.md)
 * [Credits](credits.md)
-* [License:](license.md)
-* [Table of Content](table-of-content.md)
+* [License](license.md)
 

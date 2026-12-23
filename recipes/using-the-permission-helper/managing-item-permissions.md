@@ -31,7 +31,7 @@ Here is code that saves our group permissions from the form when it is submitted
 // … process form input …
 
 $name=$permHelper->defaultFieldName('viewtopic', $id);
-$groups=\Xmf\Request::getArray($name, array(), 'POST');
+$groups=\Xmf\Request::getArray($name, [], 'POST');
 $permHelper->savePermissionForItem('viewtopic', $id, $groups);
 
 // … continue to process form …
@@ -52,7 +52,7 @@ $permHelper->deletePermissionForItem('viewtopic', $id);
 For the more complicated case, we may have more that one permission name to clean up. Assuming we also have a permissions name 'posttopic' that applies to the topic id. Of course, we could just issue a separate `deletePermissionForItem()` for each one. We can also specify it like this:
 
 ```php
-$permissionNames = array('posttopic', 'viewtopic');
+$permissionNames = ['posttopic', 'viewtopic'];
 $permHelper->deletePermissionForItem($permissionNames, $id);
 ```
 

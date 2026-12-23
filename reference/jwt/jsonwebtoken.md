@@ -18,7 +18,7 @@ Decode a JWT string _$jwtString_, validating signature and well defined register
 
 Claims such as _'exp'_, expiration time, are automatically enforced. Application specific public or claims to be verified by specifying the required claims in _$assertClaims_ array.
 
-An example array could look like this: `array('aud' => 'myscript');`
+An example array could look like this: `['aud' => 'myscript'];`
 
 If no application claims are to be validated, an empty array \(the default\) should be specified in _$assertClaims_.
 

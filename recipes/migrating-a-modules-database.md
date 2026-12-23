@@ -34,14 +34,15 @@ This will save a schema file to the module's **sql** directory. The file is name
 
 To synchronize any existing table to a stored scheme definition takes only one call to `synchronizeSchema()`.
 
+`synchronizeSchema()` returns `false` if a change failed. Return that result, so that XOOPS reports the failed update.
+
 This can add and drop tables, add and drop columns, and add and drop indexes.
 
 ```php
 function xoops_module_update_mymodule(XoopsModule $module)
 {
     $migrate = new Xmf\Database\Migrate('mymodule');
-    $result = $migrate->synchronizeSchema();
-    return true;
+    return $migrate->synchronizeSchema();
 }
 ```
 
@@ -61,7 +62,7 @@ Migrate automatically gives us an instance of [Xmf\Database\Tables](../reference
 class NewbbMigrate extends Xmf\Database\Migrate
 {
     // a array of 'old_name' => 'new_name' pairs
-    private $renameTables = array(
+    private $renameTables = [
         'bb_archive'     => 'newbb_archive',
         'bb_categories'  => 'newbb_categories',
         'bb_votedata'    => 'newbb_votedata',
@@ -80,7 +81,7 @@ class NewbbMigrate extends Xmf\Database\Migrate
         'bb_type_forum'  => 'newbb_type_forum',
         'bb_stats'       => 'newbb_stats',
         'bb_user_stats'  => 'newbb_user_stats',
-    );
+    ];
 
     /**
      * NewbbMigrate constructor.
@@ -122,9 +123,7 @@ function xoops_module_pre_update_newbb(XoopsModule $module)
 {
     XoopsLoad::load('migrate', 'newbb');
     $newbbMigrate = new NewbbMigrate();
-    $newbbMigrate->synchronizeSchema();
-
-    return true;
+    return $newbbMigrate->synchronizeSchema();
 }
 ```
 
@@ -136,7 +135,7 @@ Let's extend the previous example and suppose we also want to convert an IP Addr
 class NewbbMigrate extends Xmf\Database\Migrate
 {
     // a array of 'old_name' => 'new_name' pairs
-    private $renameTables = array(
+    private $renameTables = [
         'bb_archive'     => 'newbb_archive',
         'bb_categories'  => 'newbb_categories',
         'bb_votedata'    => 'newbb_votedata',
@@ -155,7 +154,7 @@ class NewbbMigrate extends Xmf\Database\Migrate
         'bb_type_forum'  => 'newbb_type_forum',
         'bb_stats'       => 'newbb_stats',
         'bb_user_stats'  => 'newbb_user_stats',
-    );
+    ];
 
     /**
      * NewbbMigrate constructor.
@@ -197,13 +196,13 @@ class NewbbMigrate extends Xmf\Database\Migrate
                     $this->tableHandler->alterColumn($tableName, $columnName, " bigint(16) NOT NULL  DEFAULT '0' ");
                     $this->tableHandler->update(
                         $tableName,
-                        array($columnName => "4294967296 + $columnName"),
+                        [$columnName => "4294967296 + $columnName"],
                         "WHERE $columnName < 0",
                         false
                     );
                 }
                 $this->tableHandler->alterColumn($tableName, $columnName, " varchar(45)  NOT NULL  DEFAULT '' ");
-                $this->tableHandler->update($tableName, array($columnName => "INET_NTOA($columnName)"), '', false);
+                $this->tableHandler->update($tableName, [$columnName => "INET_NTOA($columnName)"], '', false);
             }
         }
     }

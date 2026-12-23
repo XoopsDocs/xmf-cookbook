@@ -9,7 +9,7 @@ XoopsLoad('xoopsrequest');
 $cleanInput = XoopsRequest::getString('input', '');
 ```
 
-XMF has a version of Request that is regularly synchronized with newer versions, and will be the definitive version starting with XOOPS 2.5.8. This is how the same code can look with XMF:
+With XMF, the same code needs no loading step:
 
 ```php
 $input = Xmf\Request::getString('input', '');
@@ -27,5 +27,5 @@ $id = Request::getInt('id', '');
 $op = Request::getCmd('op', 'display');
 ```
 
-Autoloading for the `Xmf` namespace is managed by a [PSR-4](http://www.php-fig.org/psr/psr-4/) autoloader. The same autoloader also manages autoload for several libraries that XMF depends on. This autoloader will be standard in future XOOPS versions.
+Autoloading for the `Xmf` namespace is managed by a [PSR-4](https://www.php-fig.org/psr/psr-4/) autoloader. It is the Composer autoloader of XOOPS, which also loads the libraries that XMF depends on.
 

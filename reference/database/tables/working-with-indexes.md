@@ -7,10 +7,10 @@ Get an array of indexes defined on _$table_
 Each array entry is in the form:
 
 ```php
-    'indexname' => array(
+    'indexname' => [
         'columns' => 'column1, column2',
         'unique' => false
-    )
+    ]
 ```
 
 Returns an array of indexes on success, or _false_ on error. Additional information may be available using getLastError\(\) and getLastErrNo\(\).

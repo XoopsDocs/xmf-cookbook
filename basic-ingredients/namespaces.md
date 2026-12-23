@@ -1,8 +1,8 @@
 # Namespaces
 
-XMF uses PHP namespaces. These are new to XOOPS, so take a few minutes to learn about them. You can read the PHP manual here:
+XMF uses PHP namespaces. If they are new to you, take a few minutes to learn about them. You can read the PHP manual here:
 
-[http://php.net/manual/en/language.namespaces.php](http://php.net/manual/en/language.namespaces.php)
+[https://www.php.net/manual/en/language.namespaces.php](https://www.php.net/manual/en/language.namespaces.php)
 
 ## Global Space
 
@@ -77,7 +77,7 @@ use MyNamespace\ArrayObject;
     // ...
 ```
 
-When the code in the script refers to `ArrayObject`, it will **use** our MyNamespace version. The _use_ statement can simplify the long namespace declarations, making them easier to work with. It can even change a name if needed. Be sure and [read the manual](http://php.net/manual/en/language.namespaces.importing.php) for details.
+When the code in the script refers to `ArrayObject`, it will **use** our MyNamespace version. The _use_ statement can simplify the long namespace declarations, making them easier to work with. It can even change a name if needed. Be sure and [read the manual](https://www.php.net/manual/en/language.namespaces.importing.php) for details.
 
 This brings up an issue. How could we use the real PHP ArrayObject if needed? The answer is to add a leading backslash. That leading backslash tells PHP start looking from the highest global namespace.
 
@@ -98,13 +98,13 @@ Yes, that can get confusing. So PHP best practice suggestions discourages creati
 
 ## Xmf Namespace
 
-All Xmf classes are in the `Xmf` namespace. Some classes are levels of namespaces. For example, the [module]() related classes are in the `Xmf\Module` namespace.
+All Xmf classes are in the `Xmf` namespace. Some classes are levels of namespaces. For example, the [module](../reference/module/README.md) related classes are in the `Xmf\Module` namespace.
 
 Throughout this document we will always mention the full namespace of the Xmf classes as we refer to them.
 
 ## In Closing
 
-Namespaces become increasingly important as PHP development processes and standards mature, and are a major benefit to sharing open source code between projects. XMF introduces these to XOOPS, and future XOOPS versions will be built with them.
+Namespaces become increasingly important as PHP development processes and standards mature, and are a major benefit to sharing open source code between projects. XMF introduced them to XOOPS.
 
 Once you understand PHP namespaces, you'll find they are a very powerful tool that can make your programming experience easier when _you_ can manage the names, instead of the names managing you.
 

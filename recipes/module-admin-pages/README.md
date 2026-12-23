@@ -1,13 +1,11 @@
 # Module Admin Pages
 
-The ModuleAdmin class made it easier to achieve a more uniform user experience in XOOPS administration. The standard features it made available gave us friendlier administration features with less code. The only problem is it has been a bit of a moving target. In the next generation, the Frameworks code disappears and Xoops\Module\Admin move the functions to core. This move also adds several improvements, but some of the 2.5.x calls are incompatible with the new version.
-
-With XMF you can make your module's administration area code forward compatible by using the [Xmf\Module\Admin](../../reference/module/admin.md) class.
+The ModuleAdmin class gives the administration pages of all modules the same look and feel with little code. [Xmf\Module\Admin](../../reference/module/admin.md) offers the same features through an API that does not depend on where XOOPS keeps the class and its icons. Use it for new code, and convert older pages when you work on them.
 
 * [Hide and Seek with Icons](hide-and-seek-with-icons.md)
   * Where are the icons?
   * menu.php icons
 * [Standard Admin Pages](standard-admin-pages.md)
   * index.php conversion
-  * pages.php conversion
+  * about.php conversion
 

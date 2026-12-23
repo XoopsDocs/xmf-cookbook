@@ -13,7 +13,7 @@ $module_handler = xoops_gethandler('module');
 $module         = $module_handler->getByDirname('bar');
 $config_handler = xoops_gethandler('config');
 $moduleConfig   = $config_handler->getConfigsByCat(0, $module->getVar('mid'));
-$value = (isset($moduleConfig['foo']) ? $moduleConfig['foo'] : 'baz';
+$value = (isset($moduleConfig['foo']) ? $moduleConfig['foo'] : 'baz');
 echo "The value of 'foo' being used is: " . $value;
 ```
 

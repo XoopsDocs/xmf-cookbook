@@ -33,7 +33,7 @@
     * menu.php icons
   * [Standard Admin Pages](module-admin-pages/standard-admin-pages.md)
     * index.php conversion
-    * pages.php conversion
+    * about.php conversion
 * [Feature Your Content](manage-metadata.md)
   * SEO Slugs
   * Generate a Teaser

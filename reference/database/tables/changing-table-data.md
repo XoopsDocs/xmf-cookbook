@@ -8,7 +8,7 @@ Returns _true_ on success, or _false_ on error. Additional information may be av
 
 ## insert\(_$table_, _$columns_, _$quoteValue_\)
 
-Adds an INSERT SQL statement for the table named _$table_ to the work queue. The data to insert is supplied in _$columns_ as an array. Each element in the array is in the form `array('column' => 'value')`.
+Adds an INSERT SQL statement for the table named _$table_ to the work queue. The data to insert is supplied in _$columns_ as an array. Each element in the array is in the form `['column' => 'value']`.
 
 By default, the value portion of the supplied _$columns_ entries is quoted in the resulting SQL. To supply your own quoting, supply _false_ for _$quoteValue_. This is especially useful if you are using expressions in the values.
 
@@ -16,7 +16,7 @@ Returns _true_ on success, or _false_ on error. Additional information may be av
 
 ## update\(_$table_, _$columns_, _$criteria_, _$quoteValue_\)
 
-Adds an UPDATE SQL statement for the table named _$table_ to the work queue. The data to updated is supplied in _$columns_ as an array. Each element in the array is in the form `array('column' => 'value')`. Criteria specified in _$criteria_ to limit which rows are updated can be a CriteriaElement object, or a string to use as the where clause.
+Adds an UPDATE SQL statement for the table named _$table_ to the work queue. The data to updated is supplied in _$columns_ as an array. Each element in the array is in the form `['column' => 'value']`. Criteria specified in _$criteria_ to limit which rows are updated can be a CriteriaElement object, or a string to use as the where clause.
 
 By default, the value portion of the supplied _$columns_ entries is quoted in the resulting SQL. To supply your own quoting, supply _false_ for _$quoteValue_. This is especially useful if you are using expressions in the values.
 

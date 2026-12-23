@@ -2,7 +2,7 @@
 
 The `Xmf\Module\Helper` class is used to obtain a module helper. A module helper can simplify routine module related operations.
 
-For XOOPS 2.5 systems, the module helper returned will be an instance of the [Xmf\Module\Helper\GenericHelper](helper-1/generichelper.md).
+The module helper returned is an instance of [Xmf\Module\Helper\GenericHelper](helper-1/generichelper.md).
 
 ## getHelper\(_$dirname_\)
 

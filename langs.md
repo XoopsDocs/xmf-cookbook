@@ -1,4 +1,0 @@
-# LANGS
-
-* [English](en/)
-

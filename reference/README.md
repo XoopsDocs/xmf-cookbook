@@ -1,12 +1,12 @@
 # Reference
 
-This is a detailed overview of all of the XMF classes as of release 1.2.26.
+This is an overview of the XMF classes. It was checked against release 1.6.0. Some classes that were added after release 1.2.26 do not have a page yet.
 
 ## Contents
 
-* [Assert]()
+* [Assert](assert/README.md)
   * [Assertions](assert/assertions.md)
-* [Database]()
+* [Database](database/README.md)
   * [Migrate](database/migrate.md)
   * [TableLoad](database/tableload.md)
   * [Tables](database/tables/)
@@ -21,22 +21,22 @@ This is a detailed overview of all of the XMF classes as of release 1.2.26.
 * [FilterInput](filterinput.md)
 * [Highlighter](highlighter.md)
 * [IPAddress](ipaddress.md)
-* [Key]()
+* [Key](key/README.md)
   * [ArrayStorage](key/arraystorage.md)
   * [Basic](key/basic.md)
   * [FileStorage](key/filestorage.md)
   * [KeyAbstract](key/keyabstract.md)
   * [StorageInterface](key/storageinterface.md)
-* [Jwt]()
+* [Jwt](jwt/README.md)
   * [JsonWebToken](jwt/jsonwebtoken.md)
   * [KeyFactory](jwt/keyfactory.md)
   * [TokenFactory](jwt/tokenfactory.md)
   * [TokenReader](jwt/tokenreader.md)
 * [Language](language.md)
-* [Metagen]()
+* [Metagen](metagen/README.md)
   * [Extracting Data](metagen/extracting-data.md)
   * [Applying Data](metagen/applying-data.md)
-* [Module]()
+* [Module](module/README.md)
   * [Admin](module/admin.md)
   * [Helper](module/helper.md)
   * [Helper](module/helper-1/)

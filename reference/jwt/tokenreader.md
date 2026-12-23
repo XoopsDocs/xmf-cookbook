@@ -22,13 +22,13 @@ Returns the token payload as stdClass, or false if token was invalid.
 
 ## TokenReader::fromRequest\(_$key_, _$attributeName_,  _$assertClaims_\)
 
-Extracts a token string from the cookie named by _$attributeName_, and uses `TokenReader::fromString()` to process using the specified _$key_ and _$assertClaims_.
+Extracts a token string from the request variable named by _$attributeName_, and uses `TokenReader::fromString()` to process using the specified _$key_ and _$assertClaims_.
 
 Returns the token payload as stdClass, or false if token was invalid.
 
 ## TokenReader::fromHeader\(_$key_, _$assertClaims_, _$headerName_\)
 
-Extracts a token string from the cookie named by _$headerName_, and uses `TokenReader::fromString()` to process using the specified _$key_ and _$assertClaims_.
+Extracts a token string from the HTTP header named by _$headerName_, and uses `TokenReader::fromString()` to process using the specified _$key_ and _$assertClaims_.
 
 The header is expected to be an bearer token in the authorization header. The default for _$headerName_ should not normally need to be changed.
 

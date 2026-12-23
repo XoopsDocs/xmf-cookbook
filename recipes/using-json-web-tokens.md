@@ -7,7 +7,7 @@ For detailed information on JWT, please refer to these resources:
 * [jwt.io](https://jwt.io/)
 * [RFC7519](https://tools.ietf.org/html/rfc7519)
 
-The [Xmf\Jwt namespace]() reference section details the JWT support provided in XMF.
+The [Xmf\Jwt namespace](../reference/jwt/README.md) reference section details the JWT support provided in XMF.
 
 ## Why do we need JWT?
 
@@ -41,10 +41,68 @@ Clicking the button will invoke the same script through Ajax, including the JWT 
 
 When invoked through Ajax, the script verifies the token from the header. Tokens are only valid for 2 minutes after being issued. This might be too short for a real application, but it quickly demonstrates expiration.
 
-This example script can be copied into almost any module directory in XOOPS and run. Watching the interaction through the javascript console or developer tools demonstrates the full cycle of interaction.
+Copy this example script into the directory of any active module and open it in the browser. Watching the interaction through the javascript console or developer tools demonstrates the full cycle of interaction.
 
 ## Ajax protection with JWT
 
+```php
+<?php
+
+use Xmf\Jwt\TokenFactory;
+use Xmf\Jwt\TokenReader;
+use Xmf\Request;
+
+require_once dirname(__DIR__, 2) . '/mainfile.php';
+
+// claims we want to assert (verify)
+$assertClaims = ['aud' => basename(__FILE__)];
+
+if (0 === strcasecmp(Request::getHeader('X-Requested-With', ''), 'XMLHttpRequest')) {
+    $GLOBALS['xoopsLogger']->activated = false;
+    header('Content-Type: application/json; charset=utf-8');
+    $token = TokenReader::fromHeader('test', $assertClaims);
+    if (false === $token) {
+        http_response_code(401);
+        echo json_encode(['error' => 'not authorized']);
+        exit;
+    }
+
+    // The real work can happen here!
+
+    echo json_encode(['saw' => $token->data]);
+    exit;
+}
+
+require_once XOOPS_ROOT_PATH . '/header.php';
+
+// add an information claim to our payload
+$claims = array_merge($assertClaims, ['data' => 'mydata']);
+$token  = TokenFactory::build('test', $claims, 120);
+$url    = basename(__FILE__);
+
+echo <<<EOT
+<button type="button" id="jwt-demo">Click me</button>
+<script>
+document.getElementById('jwt-demo').addEventListener('click', async () => {
+    const response = await fetch('{$url}', {
+        headers: {
+            'X-Requested-With': 'XMLHttpRequest',
+            'Authorization': 'Bearer {$token}'
+        }
+    });
+    const data = await response.json();
+    if (response.ok) {
+        // do something useful
+        console.log(data.saw);
+    } else {
+        // communicate issue to user
+        alert(data.error);
+    }
+});
+</script>
+EOT;
+
+require_once XOOPS_ROOT_PATH . '/footer.php';
 ```php
 <?php
 

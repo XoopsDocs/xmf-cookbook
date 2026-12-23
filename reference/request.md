@@ -20,7 +20,7 @@ The hash in which the named variable is to be source can be specified in _$hash_
 
 The default, used for any other values, is the data contained in the REQUEST superglobal.
 
-The type specified in _$type_ is the data type that controls how the data is cleaned and the type of the return value. Valid types are described in [FilterInput:clean\(\)](https://github.com/xoops/xmf-cookbook/tree/2971b4bb568db7c6791e293e50ffc917d75ed81f/en/book/filterinput/README.php)
+The type specified in _$type_ is the data type that controls how the data is cleaned and the type of the return value. Valid types are described in [FilterInput::clean\(\)](filterinput.md)
 
 A bitmask in _$mask_ can specify options to the cleaning process. Possible values are:
 

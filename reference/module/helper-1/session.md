@@ -2,7 +2,7 @@
 
 The `Xmf\Module\Helper\Session` class is a module aware helper for using the session storage for module related data. This helper isolates the module related data by applying a module specific prefix to each key.
 
-`Xmf\Module\Helper\Session` extends [Xmf\Module\Helper\AbstractHelper](https://github.com/xoops/xmf-cookbook/tree/2971b4bb568db7c6791e293e50ffc917d75ed81f/en/book/module/abstracthelper.php).
+`Xmf\Module\Helper\Session` extends [Xmf\Module\Helper\AbstractHelper](abstracthelper.md).
 
 ## new Session\(_$dirname_\)
 

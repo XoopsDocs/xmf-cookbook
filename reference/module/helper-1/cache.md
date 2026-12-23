@@ -2,7 +2,7 @@
 
 The `Xmf\Module\Helper\Cache` class is a module aware helper for using the system cache for module related data. The underlying cache is a key value store. This helper isolates the module related data by applying a module specific prefix to each key.
 
-`Xmf\Module\Helper\Cache` extends [Xmf\Module\Helper\AbstractHelper](https://github.com/XoopsDocs/xmf-cookbook/tree/fe9f7aa71cb38a3faba2ff745352b2de77a33b6f/en/book/module/abstracthelper.php).
+`Xmf\Module\Helper\Cache` extends [Xmf\Module\Helper\AbstractHelper](abstracthelper.md).
 
 ## new Cache\(_$dirname_\)
 
