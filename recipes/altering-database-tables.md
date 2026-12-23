@@ -45,11 +45,15 @@ function xoops_module_update_pedigree()
     if($tables->useTable('eigenaar')) { // if this returns false, there is no table
         $tables->renameTable('eigenaar', 'pedigree_owner');
         if(!$tables->executeQueue()) {
-            echo '<br />' . _AM_PED_UPGRADEFAILED  . ' ' . $tables->getLastError();
+            echo '<br>' . _AM_PED_UPGRADEFAILED . ' ' . $tables->getLastError();
+            return false;
         }
     }
+    return true;
 }
 ```
+
+Return `true` when the update succeeded. If the function returns nothing or `false`, XOOPS reports the update of the module as failed.
 
 ## Add a Column to a Table
 
@@ -63,9 +67,11 @@ function xoops_module_update_pedigree()
         $tables->renameTable('eigenaar', 'pedigree_owner');
         $tables->addColumn('pedigree_owner', 'registrar_code', "varchar(24) NOT NULL DEFAULT ''");
         if(!$tables->executeQueue()) {
-            echo '<br />' . _AM_PED_UPGRADEFAILED  . ' ' . $tables->getLastError();
+            echo '<br>' . _AM_PED_UPGRADEFAILED . ' ' . $tables->getLastError();
+            return false;
         }
     }
+    return true;
 }
 ```
 

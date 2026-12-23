@@ -12,7 +12,7 @@ Use the IP address specified in the server request data to instantiate a IPAddre
 
 ## asReadable\(\)
 
-Returns the presentation \(human readable\) form of address. The address will be returned in canonical textual representation -- dotted quad for IPv4, and [RFC5952](http://tools.ietf.org/html/rfc5952) for IPv6.
+Returns the presentation \(human readable\) form of address. The address will be returned in canonical textual representation -- dotted quad for IPv4, and [RFC5952](https://tools.ietf.org/html/rfc5952) for IPv6.
 
 If the IP address provided at instantiation was invalid, **false** will be returned.
 

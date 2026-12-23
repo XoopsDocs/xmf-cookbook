@@ -6,7 +6,7 @@ System group permissions use a string _$gperm\_name_ as a permission name, and a
 
 This helper streamlines using permissions by automatically using module and group information that can be inferred.
 
-`Xmf\Module\Helper\Permission` extends [Xmf\Module\Helper\AbstractHelper](https://github.com/xoops/xmf-cookbook/tree/2971b4bb568db7c6791e293e50ffc917d75ed81f/en/book/module/abstracthelper.php).
+`Xmf\Module\Helper\Permission` extends [Xmf\Module\Helper\AbstractHelper](abstracthelper.md).
 
 ## new Permission\(_$dirname_\)
 
@@ -47,8 +47,6 @@ Delete the permission named _$gperm\_name_ for the item identified by _$gperm\_i
 Alternately, _$gperm\_name_ can be an array of permission names, and all the named permissions for the specified item will be deleted for all groups.
 
 The intended use of this method is to in response to the item _$gperm\_itemid_ being deleted.
-
-public object
 
 ## getGroupSelectFormForItem\(_$gperm\_name_, _$gperm\_itemid_, _$caption_, _$name_, _$include\_anon_, _$size_, _$multiple_\)
 

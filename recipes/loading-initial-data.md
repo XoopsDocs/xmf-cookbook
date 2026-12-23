@@ -43,7 +43,7 @@ You can also load data directly from an array, using TableLoad::loadTableFromArr
 Take the file describe in the previous step, and load it to an array using [Xmf\Yaml](../reference/yaml.md).
 
 ```php
-    $data = Yaml::readWrapped(ranks-data.yml');
+    $data = Yaml::read('ranks-data.yml');
 ```
 
 Now, we can work with the data, changing it before inserting it. We will assume your application provides a translate\(\) function to return a localized string for the title.
@@ -80,7 +80,7 @@ With `TableLoad` extracting a fresh revision of the help pages is this simple:
 ```php
 $criteria = new CriteriaCompo(new Criteria('page_set_home', 'Help:Index', '='));
 $criteria->add(new Criteria('active', '1', '='), 'AND');
-$skipColumns = array('gwiki_id');
+$skipColumns = ['gwiki_id'];
 $status = TableLoad::saveTableToYamlFile('gwiki_pages', 'helppages.yml', $criteria, $skipColumns);
 ```
 
@@ -92,7 +92,7 @@ Loading is also more complicated, as we need to mark any existing help pages as 
     $criteria = new Criteria('page_set_home', 'Help:Index', '=');
     if (0 < TableLoad::countRows('gwiki_pages', $criteria)) {
         $migrate = new Tables();
-        $values = array('active' => '0');
+        $values = ['active' => '0'];
         $migrate->useTable('gwiki_pages');
         $migrate->update('gwiki_pages', $values, $criteria);
         $migrate->executeQueue(true);

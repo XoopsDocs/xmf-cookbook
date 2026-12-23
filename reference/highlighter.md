@@ -10,9 +10,9 @@ _$words_ is an array of strings to find and highlight. If it is a string, it is 
 
 _$body_ is text to which highlight is to be applied.
 
-_$pre_ is the markup to be used to start a highlight. By default, it is "".
+_$pre_ is the markup to be used to start a highlight. By default, it is `<mark>`.
 
-_$post_ is the markup to be used to start a highlight. By default, it is "&lt;/strong&gt;".
+_$post_ is the markup to be used to end a highlight. By default, it is `</mark>`.
 
 The highlighted version of _$body_ is returned.
 
