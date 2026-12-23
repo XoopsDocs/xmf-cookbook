@@ -7,8 +7,12 @@
 If your XOOPS system runs behind a proxy such as a load balancer, by default [Xmf\IPAddress](ipaddress.md) will 
 return the address of your proxy, not the client address.
 
-To have IPAddress use ProxyCheck to report the client IP, establish a proxy_env key in 
-*xoops_data/configs/xoopsconfig.php* that reflects the header name your proxy is configured to use to indicate 
+To have IPAddress use ProxyCheck to report the client IP, set two keys in *xoops_data/configs/xoopsconfig.php*: 
+`proxy_env` and `proxy_trusted`.
+
+### proxy_env
+
+This key names the header. It reflects the header name your proxy is configured to use to indicate 
 the IP address of client that initiated the current request. Note that the value expected is the PHP $_SERVER variable 
 key set to hold that header, not the actual HTTP header name.
 
@@ -24,8 +28,19 @@ Example for the common X-Forwarded-For header:
 
 `'proxy_env' => 'HTTP_X_FORWARDED_FOR',`
 
-If the $_SERVER key specified in `proxy_env` exists, the IP address specified in that header will be used by 
-`Xmf\IPAddress` if it is valid and routable.
+### proxy_trusted
+
+*Since XMF 1.3.3 (1.2.33 for PHP 7.4).* This key lists the addresses of your proxies, or ranges of them:
+
+`'proxy_trusted' => ['10.0.0.1', '192.168.0.0/16'],`
+
+**Without `proxy_trusted`, the header is ignored.** Sites that set only `proxy_env` for an older version must add it.
+
+### How the address is found
+
+The header is used only if the request comes directly from a trusted proxy. Its entries are read from right to left, 
+trusted proxies are skipped, and the first other address is the client. If that address is not valid and routable, 
+`Xmf\IPAddress` reports the address of the proxy.
 
 **Note:** This class is intended to be used only with a proxy you (or your hosting) control that sets the header you 
 specifed. That proxy should also NOT forward to you any proxy related headers it did not set. Relying on the IP address 

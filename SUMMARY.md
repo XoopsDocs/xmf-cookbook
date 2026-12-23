@@ -2,6 +2,7 @@
 
 * [Introduction](README.md)
 * [XMF Cookbook](xmf-cookbook.md)
+* [What's New in XMF](whats-new.md)
 * [Basic Ingredients](basic-ingredients/README.md)
   * [Namespaces](basic-ingredients/namespaces.md)
   * [Autoloading](basic-ingredients/autoloading.md)
@@ -22,6 +23,7 @@
     * [Standard Admin Pages](recipes/module-admin-pages/standard-admin-pages.md)
   * [Manage Metadata](recipes/manage-metadata.md)
   * [Highlighting Content](recipes/highlighting-content.md)
+  * [Using ULIDs](recipes/using-ulids.md)
 * [Reference](reference/README.md)
   * [Assert](reference/assert/README.md)
     * [Assertions](reference/assert/assertions.md)
@@ -68,8 +70,8 @@
   * [Random](reference/random.md)
   * [Request](reference/request.md)
   * [StopWords](reference/stopwords.md)
+  * [Ulid](reference/ulid.md)
   * [Uuid](reference/uuid.md)
   * [Yaml](reference/yaml.md)
 * [Credits](credits.md)
 * [License](license.md)
-

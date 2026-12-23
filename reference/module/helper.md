@@ -26,6 +26,19 @@ Returns an Object Handler for the module's _$name_ handler, or false if the hand
 
 Load language support for _$name_ for this module
 
+## trans\(_$key_, _$params_, _$domain_, _$count_, _$locale_\)
+
+_Since XMF 1.6._ Returns the translation of _$key_ for this module. If there is no translation, it returns the key itself.
+
+* _$params_ is an array of values to insert into the text.
+* _$domain_ names the language file. The default is 'main'.
+* _$count_ selects the plural form.
+* _$locale_ is another language for this call only.
+
+## transAdmin\(\), transUser\(\), transMail\(\), transCore\(\)
+
+_Since XMF 1.6._ Short forms of trans\(\) with a fixed _$domain_. They take _$key_, _$params_, _$count_ and _$locale_.
+
 ## setDebug\(_$bool_\)
 
 Set debug option for the helper on \(_true_\) or off \(_false_.\) The default for _$bool_, if not specified, is _true_.
@@ -45,6 +58,10 @@ Returns true if the current user has admin rights to this module, otherwise fals
 ## url\(_$url_\)
 
 Returns an absolute URL for a module relative URL specified in _$url_.
+
+## relativeUrl\(_$url_\)
+
+_Since XMF 1.3._ Returns the URL for a module relative URL without scheme and host, such as `/modules/mymodule/assets/app.js`. This is the form that `$xoTheme->addScript()` expects. It is also correct when XOOPS is installed in a subdirectory.
 
 ## path\( string $path = '' \)
 

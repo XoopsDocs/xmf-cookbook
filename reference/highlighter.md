@@ -16,3 +16,8 @@ _$post_ is the markup to be used to end a highlight. By default, it is `</mark>`
 
 The highlighted version of _$body_ is returned.
 
+## Highlighter::applyPlainText\(_$words_, _$body_, _$pre_, _$post_\)
+
+_Since XMF 1.4._ Highlight words in plain text and return HTML. The text is escaped, so do not escape it yourself. The arguments are the same as for apply\(\), but _$body_ is plain text.
+
+Use apply\(\) for text that is already HTML, and applyPlainText\(\) for everything else.

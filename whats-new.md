@@ -1,0 +1,30 @@
+# What's New in XMF
+
+Earlier editions of this book described XMF 1.2.26. This page lists what module developers can use since then, and what has changed.
+
+XOOPS 2.7.5 includes XMF 1.5, and XOOPS 2.8.0 includes XMF 1.6. XMF 1.3 and later need PHP 8.2.
+
+## New Features
+
+| Since | Feature |
+| --- | --- |
+| 1.6 | `Xmf\I18n`: translations with a fallback to the existing language constants, and `trans()` in the [module helper](reference/module/helper.md) |
+| 1.6 | `Xmf\Permissions`: one page for all permissions of a module |
+| 1.6 | `Xmf\Versioning`: keep, compare and restore versions of your content |
+| 1.6 | `Xmf\ImportExport`: import and export of CSV and JSON |
+| 1.6 | `Xmf\Presentation` and `Xmf\Pagination`: data tables and paged results |
+| 1.4 | [Request::getStrictInt\(\)](reference/request.md), [Highlighter::applyPlainText\(\)](reference/highlighter.md), [checkPermissionForGroups\(\)](reference/module/helper-1/permission.md) |
+| 1.3.4 | `saveIfAbsent()` and `replaceIfDamaged()` for [stored keys](reference/key/filestorage.md) |
+| 1.3 | [relativeUrl\(\)](reference/module/helper.md), [setMultilingualNormalizer\(\)](reference/metagen/extracting-data.md) |
+| 1.2.28 | [ULIDs](recipes/using-ulids.md) |
+
+## Changes to Check in Your Module or Site
+
+* **Sites behind a proxy** must set `proxy_trusted` in addition to `proxy_env` since XMF 1.3.3. See [ProxyCheck](reference/proxycheck.md).
+* **Request** returns the default if an array is posted where a single value is expected \(1.4\). Before, `getInt()` returned 0 and `getString()` returned 'Array'.
+* **Migrate** throws a `\RuntimeException` when it cannot read a table \(1.3.3\), instead of continuing with a wrong definition.
+* **Permissions**: the permission helper returns false for a blank permission name or a negative item id \(1.5\).
+* **Keys**: `saveIfAbsent()` needs a working file lock to create a key \(1.5\). Check what it returns.
+* **Ulid::decodeRandomness\(\)** returns a string instead of an integer.
+
+The complete list is in the [releases of XMF](https://github.com/XOOPS/xmf/releases).
