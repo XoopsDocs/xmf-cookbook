@@ -8,6 +8,7 @@
   * Insert Values
   * Count Things
   * Use Translations in Templates
+* [Images for Each Language](images-for-each-language.md)
 * [Using the Permission Helper](using-the-permission-helper/)
   * [Checking Permissions](using-the-permission-helper/checking-permissions.md)
     * Does the User Have Permission for an Item?
@@ -43,6 +44,9 @@
   * Save a Version
   * Show and Restore Versions
   * Compare Two Versions
+* [Reading Stored Data Safely](reading-stored-data.md)
+  * Replace unserialize\(\)
+  * Write JSON from Now On
 * [Module Admin Pages](module-admin-pages/)
   * [Hide and Seek with Icons](module-admin-pages/hide-and-seek-with-icons.md)
     * Where are the icons?
@@ -50,6 +54,9 @@
   * [Standard Admin Pages](module-admin-pages/standard-admin-pages.md)
     * index.php conversion
     * about.php conversion
+* [Lists with Pages and Sorting](lists-with-pages.md)
+  * The Page
+  * The Template
 * [Feature Your Content](manage-metadata.md)
   * SEO Slugs
   * Generate a Teaser

@@ -12,7 +12,7 @@ XOOPS 2.7.5 includes XMF 1.5, and XOOPS 2.8.0 includes XMF 1.6. XMF 1.3 and late
 | 1.6 | [One page for all permissions of a module](recipes/a-permission-page.md), with rights for single users and inherited rights |
 | 1.6 | [Versions of your content](recipes/keeping-versions-of-content.md): keep, compare and restore them |
 | 1.6 | [Import and export](recipes/import-and-export.md) of CSV and JSON files |
-| 1.6 | `Xmf\Presentation` and `Xmf\Pagination`: data tables and paged results |
+| 1.6 | [Lists with pages and sorting](recipes/lists-with-pages.md) |
 | 1.4 | [Request::getStrictInt\(\)](reference/request.md), [Highlighter::applyPlainText\(\)](reference/highlighter.md), [checkPermissionForGroups\(\)](reference/module/helper-1/permission.md) |
 | 1.3.4 | `saveIfAbsent()` and `replaceIfDamaged()` for [stored keys](reference/key/filestorage.md) |
 | 1.3 | [relativeUrl\(\)](reference/module/helper.md), [setMultilingualNormalizer\(\)](reference/metagen/extracting-data.md) |
