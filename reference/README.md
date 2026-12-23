@@ -20,6 +20,7 @@ This is an overview of the XMF classes. It was checked against release 1.6.0. So
 * [Debug](debug.md)
 * [FilterInput](filterinput.md)
 * [Highlighter](highlighter.md)
+* [I18n](i18n.md)
 * [IPAddress](ipaddress.md)
 * [Key](key/README.md)
   * [ArrayStorage](key/arraystorage.md)

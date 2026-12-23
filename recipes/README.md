@@ -3,6 +3,11 @@
 * [Introducing Module Helpers](introducing-module-helpers.md)
   * Simplify Reading Module Configs
   * Easy Access to Module Object
+* [Translating a Module](translating-a-module.md)
+  * Read an Existing Constant
+  * Insert Values
+  * Count Things
+  * Use Translations in Templates
 * [Using the Permission Helper](using-the-permission-helper/)
   * [Checking Permissions](using-the-permission-helper/checking-permissions.md)
     * Does the User Have Permission for an Item?
