@@ -36,3 +36,6 @@ Look up the word _$key_ in the list of [stop words](https://en.wikipedia.org/wik
 
 Returns _true_ if the word is significant, or _false_ if it is a stop word.
 
+## Metagen::setMultilingualNormalizer\(_$normalizer_\)
+
+_Since XMF 1.3._ Register a callable that reduces text with several languages, such as `[en]...[/en][fr]...[/fr]`, to one of them. Metagen calls it before it extracts keywords or a description. The callable receives the text and returns the text to use. Pass null to remove it.

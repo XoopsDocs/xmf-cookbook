@@ -20,6 +20,12 @@ Normally an admin user always has permission. If _$trueifadmin_, an optional boo
 
 Returns true if the user has the permission, otherwise false.
 
+## checkPermissionForGroups\(_$gperm\_name_, _$gperm\_itemid_, _$groups_\)
+
+_Since XMF 1.4._ Check a permission for the given groups instead of those of the current user, for example to find out what another user may see. _$groups_ is one group id or an array of them. As with checkPermission\(\), the administrators group always has permission.
+
+Returns true if one of the groups has the permission, otherwise false.
+
 ## getItemIds(_$gperm\_name_, _$gperm\_groupid_)
 
 Returns an array of items for which the group(s) specified in _$gperm\_groupid_ have the permission named in _$gperm\_name_.
@@ -65,4 +71,3 @@ Generate a default name to be used for the XoopsFormSelectGroup based on _$gperm
 If you do not specify the name in `getGroupSelectFormForItem()` this allows you to determine the element name to retrieve the user input.
 
 Returns a string.
-

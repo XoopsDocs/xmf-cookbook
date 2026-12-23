@@ -36,6 +36,14 @@ Invokes getVar\(\) requesting an INTEGER type. If not otherwise specified, the d
 
 Returns an integer.
 
+## Request::getStrictInt\(_$name_, _$default_, _$hash_\)
+
+_Since XMF 1.4._ Reads an integer without converting anything else into one. Only "0", or digits without a leading zero and with an optional "-", are accepted. For any other value, such as "1.0", " 1", "01" or an array, the default is returned. If not otherwise specified, the default value is null.
+
+Use it where a wrong value must not silently become 0, for example for the id of an item to delete.
+
+Returns an integer, or the default.
+
 ## Request::getFloat\(_$name_, _$default_, _$hash_\)
 
 Invokes getVar\(\) requesting an FLOAT type. If not otherwise specified, the default value is 0.0. The float filter only allows digits and periods.
@@ -108,6 +116,10 @@ Returns the HTTP request header named _$headerName_, or the default. If not othe
 
 Returns a string.
 
+## Request::resetHeaders\(\)
+
+_Since XMF 1.4._ getHeader\(\) remembers the request headers. This method clears them. It is only needed in tests and long-running scripts that change $\_SERVER.
+
 ## Request::hasVar\(_$name_, _$hash_\)
 
 Check if the variable named _$name_ exists in the hash named _$hash_.
@@ -131,4 +143,3 @@ Returns an array.
 Sets an array of variables, as specified in _$array_ as name=&gt;value pairs, in the specified _$hash_. If the named variable exists, it will only be overwritten if _$overwrite_ is true \(which is the default\). A _$hash_ value of 'METHOD' \(which is the default\) will use the hash based on the HTTP request method.
 
 This method does not return a value.
-

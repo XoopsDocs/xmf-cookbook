@@ -1,6 +1,6 @@
 # Reference
 
-This is an overview of the XMF classes. It was checked against release 1.6.0. Some classes that were added after release 1.2.26 do not have a page yet.
+This is an overview of the XMF classes. It was checked against release 1.6.0. Some newer classes do not have a page yet. [What's New in XMF](../whats-new.md) lists them.
 
 ## Contents
 
@@ -49,5 +49,6 @@ This is an overview of the XMF classes. It was checked against release 1.6.0. So
 * [Random](random.md)
 * [Request](request.md)
 * [StopWords](stopwords.md)
+* [Ulid](ulid.md)
 * [Uuid](uuid.md)
 * [Yaml](yaml.md)
