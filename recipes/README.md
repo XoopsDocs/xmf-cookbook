@@ -36,6 +36,9 @@
   * Apply a Transform
   * Save Table Data in YAML
   * Case Study
+* [Import and Export](import-and-export.md)
+  * Export to a Spreadsheet
+  * Import
 * [Module Admin Pages](module-admin-pages/)
   * [Hide and Seek with Icons](module-admin-pages/hide-and-seek-with-icons.md)
     * Where are the icons?
