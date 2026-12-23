@@ -15,6 +15,10 @@
   * [Managing Item Permissions](using-the-permission-helper/managing-item-permissions.md)
     * Assign Permissions to an Item From a Form
     * Clean Up Permissions When an Item is Deleted
+* [A Permission Page for Your Module](a-permission-page.md)
+  * Build the Page
+  * Rights for Single Users
+  * Inherited Rights
 * [Using the Session Helper](using-the-session-helper.md)
   * Save and Retrieve Context
 * [Use JSON Web Tokens](using-json-web-tokens.md)

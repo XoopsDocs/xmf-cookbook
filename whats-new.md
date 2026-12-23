@@ -9,7 +9,7 @@ XOOPS 2.7.5 includes XMF 1.5, and XOOPS 2.8.0 includes XMF 1.6. XMF 1.3 and late
 | Since | Feature |
 | --- | --- |
 | 1.6 | [Translations](recipes/translating-a-module.md) with a fallback to the existing language constants, and `trans()` in the [module helper](reference/module/helper.md) |
-| 1.6 | `Xmf\Permissions`: one page for all permissions of a module |
+| 1.6 | [One page for all permissions of a module](recipes/a-permission-page.md), with rights for single users and inherited rights |
 | 1.6 | `Xmf\Versioning`: keep, compare and restore versions of your content |
 | 1.6 | `Xmf\ImportExport`: import and export of CSV and JSON |
 | 1.6 | `Xmf\Presentation` and `Xmf\Pagination`: data tables and paged results |
