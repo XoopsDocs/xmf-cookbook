@@ -1,6 +1,6 @@
 # Reference
 
-This is an overview of the XMF classes. It was checked against release 1.6.0. Some newer classes do not have a page yet. [What's New in XMF](../whats-new.md) lists them.
+This is an overview of the XMF classes. It was checked against release 1.6.1. Some newer classes do not have a page yet. [What's New in XMF](../whats-new.md) lists them.
 
 ## Contents
 
@@ -54,4 +54,5 @@ This is an overview of the XMF classes. It was checked against release 1.6.0. So
 * [StopWords](stopwords.md)
 * [Ulid](ulid.md)
 * [Uuid](uuid.md)
+* [Versioning](versioning.md)
 * [Yaml](yaml.md)

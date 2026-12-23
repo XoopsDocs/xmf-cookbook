@@ -39,6 +39,10 @@
 * [Import and Export](import-and-export.md)
   * Export to a Spreadsheet
   * Import
+* [Keeping Versions of Content](keeping-versions-of-content.md)
+  * Save a Version
+  * Show and Restore Versions
+  * Compare Two Versions
 * [Module Admin Pages](module-admin-pages/)
   * [Hide and Seek with Icons](module-admin-pages/hide-and-seek-with-icons.md)
     * Where are the icons?
